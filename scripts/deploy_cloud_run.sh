@@ -13,7 +13,7 @@ gcloud run deploy "$SERVICE" \
   --image "$IMAGE" \
   --region "$REGION" \
   --allow-unauthenticated \
-  --set-env-vars MODEL_NAME="namo-stub"
+  --set-env-vars MODEL_NAME="namo-stub",ASTRAL_API_KEY="dummy_key"
 
 echo "🌐 Service URL:"
 gcloud run services describe "$SERVICE" --region "$REGION" --format='value(status.url)'
